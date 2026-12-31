@@ -17,7 +17,7 @@ CONFIG = {
     'CONSENT_PARTY': 'End My Timeshare Now, operated by Legal Advocate Group, and the timeshare exit companies and attorneys it works with',
     'UPDATED':  '31 December 2026',
     # Google Sheet script /exec URL. '' = test mode (nothing sent, noindex).
-    'ENDPOINT': '',
+    'ENDPOINT': 'https://script.google.com/macros/s/AKfycbwDNgI6kS38KeKG1Urw-Qu8WadMY19hi6-IL7-BjfCWcR4y2LkU0Y4EP4956sMuydW6/exec',
     'LEAD_SECRET': 'emt-Qx7Lr2Vw9Kd4Tz',
     # Buyer's rules. e.g. {'mustAnswer': {'mortgage': 'Yes'}, 'excludedResorts': ['RCI']}
     'RULES':    {'mustAnswer': {}, 'excludedResorts': []},
